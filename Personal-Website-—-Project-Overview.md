@@ -1,5 +1,3 @@
-# Personal Website — Project Overview
-
 ## Introduction
 
 This project is a complete rebuild of benvaes.be, my personal
